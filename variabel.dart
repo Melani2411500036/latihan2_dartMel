@@ -1,10 +1,11 @@
 void main() {
-  var name = "Hanin";
+  String nama = "Melani";
+  int umur = 20;
+  double tinggi = 160.5;
+  bool isMahasiswa = true;
 
-  int age = 20;
-  double height = 145;
-  String language = "Flutter";
-  bool isStudent = true;
-
-  print('Nama: $name, Umur: $age, Tinggi: $height, Belajar: $language');
+  print("Nama: $nama");
+  print("Umur: $umur");
+  print("Tinggi: $tinggi cm");
+  print("Mahasiswa: $isMahasiswa");
 }

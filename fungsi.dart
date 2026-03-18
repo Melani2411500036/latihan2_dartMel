@@ -1,8 +1,16 @@
-int tambah(int a, int b) {
-  return a + b;
+void cekKelulusan(String nama, int nilai) {
+  if (nilai >= 75) {
+    print("Mahasiswa: $nama");
+    print("Nilai: $nilai");
+    print("Status: Lulus");
+  } else {
+    print("Mahasiswa: $nama");
+    print("Nilai: $nilai");
+    print("Status: Tidak Lulus");
+  }
 }
 
-void main() {
-  int hasil = tambah(10, 5);
-  print("Hasil penjumlahan: $hasil");
+// Contoh fungsi tambahan
+int tambah(int a, int b) {
+  return a + b;
 }

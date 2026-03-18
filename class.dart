@@ -1,17 +1,16 @@
 class Mahasiswa {
-  String nama = "";
-  int umur = 0;
+  String nama;
+  int nilai;
+
+  Mahasiswa(this.nama, this.nilai);
 
   void tampilkanData() {
-    print("Nama Mahasiswa: $nama");
-    print("Umur: $umur");
+    print("Nama: $nama");
+    print("Nilai: $nilai");
   }
 }
 
 void main() {
-  // Membuat objek dari class Mahasiswa
-  Mahasiswa mhs = Mahasiswa();
-  mhs.nama = "Hanin Fadhilah";
-  mhs.umur = 20;
-  mhs.tampilkanData();
+  Mahasiswa mhs1 = Mahasiswa("Melani", 85);
+  mhs1.tampilkanData();
 }
